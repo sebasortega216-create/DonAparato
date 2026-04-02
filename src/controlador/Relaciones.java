@@ -27,8 +27,8 @@ public class Relaciones {
         ventanaReg.setCoordinador(coordinador);
         ventanaLista.setCoordinador(coordinador);
         
-        coordinador.setVentanaPrincipal(ventanaPpal); // Usa ventanaPpal
-        coordinador.setProcesos(procesos);             // Usa procesos
+        coordinador.setVentanaPrincipal(ventanaPpal); 
+        coordinador.setProcesos(procesos);             
         coordinador.setVentanaRegistrar(ventanaReg);
         coordinador.setVentanaConsultarLista(ventanaLista);
         coordinador.setClienteDAO(clienteDAO);

@@ -63,8 +63,7 @@ public class VentanaPrincipal extends JFrame implements ActionListener  {
         pnlCliente.setBounds(10, 10, 550, 175);
         panel.add(pnlCliente);
 
-      
-     // --- FILA 1: DOCUMENTO ---
+   
      // --- FILA 1: DOCUMENTO (Arriba solo) ---
         JLabel lblDocumento = new JLabel("Documento:");
         lblDocumento.setBounds(20, 30, 80, 25);
@@ -354,6 +353,9 @@ public class VentanaPrincipal extends JFrame implements ActionListener  {
         lblDatosUsuario.setText("Cliente con documento " + doc + " no existe.");
     }
 
-    public void setCoordinador(Coordinador c) { this.miCoordinador = c; }
+    public void setCoordinador(Coordinador c) {
+       this.miCoordinador = c; 
+       
+    }
 
 }

@@ -16,7 +16,7 @@ public class ClienteDAO {
         ConexionBD conexion = new ConexionBD();
         
         if (conexion == null) {
-            System.out.println("❌ Error: conexión nula en ClienteDAO");
+            System.out.println(" Error: conexión nula en ClienteDAO");
             return "no";
         }
         PreparedStatement ps = null;
@@ -50,7 +50,7 @@ public class ClienteDAO {
         ClienteDTO dto = null;
         ConexionBD conexion = new ConexionBD();
         if (conexion == null) {
-            System.out.println("❌ Error: conexión nula en ClienteDAO");
+            System.out.println(" Error: conexión nula en ClienteDAO");
             return null;
         }
 
@@ -89,7 +89,7 @@ public class ClienteDAO {
         ArrayList<ClienteDTO> lista = new ArrayList<>();
         ConexionBD conexion = new ConexionBD();
         if (conexion == null) {
-            System.out.println("❌ Error: conexión nula en ClienteDAO");
+            System.out.println(" Error: conexión nula en ClienteDAO");
             return lista; // lista vacía
         }
         PreparedStatement ps = null;
@@ -127,7 +127,7 @@ public class ClienteDAO {
         String resultado = "error";
         ConexionBD conexion = new ConexionBD();
         if (conexion == null) {
-            System.out.println("❌ Error: conexión nula en ClienteDAO");
+            System.out.println(" Error: conexión nula en ClienteDAO");
             return "error";
         }
         PreparedStatement ps = null;

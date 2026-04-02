@@ -99,4 +99,4 @@ public class Coordinador {
             miVentanaPrincipal.mostrarErrorClienteNoEncontrado(documento);
         }
     }
-}// <--- ESTA CIERRA LA CLASE
+}
